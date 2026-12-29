@@ -1,4 +1,4 @@
-# Python Mini Projects
+# Python Mini Applications
 
 Ten console-based Python programs, built to practise programming fundamentals and problem solving.
 
